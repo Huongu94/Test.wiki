@@ -60,6 +60,7 @@
    - Time response
    - Trạng thái giao dịch
 ## II. Doanh thu theo hình thức( chọn xem doanh thu từng hình thức: BANK, VÍ, THẺ)
+
 **A. Doanh thu từ BANK**
 
 **1. Trang chi tiết doanh thu của BANK**
@@ -122,7 +123,9 @@
         - Time response
         - Trạng thái giao dịch
         
+
 **B. Doanh thu từ VÍ**
+
 **1. Trang doanh thu chi tiết của VÍ**
 - Show bảng doanh thu từ Ví ,có so sánh giữa các hình thức : 
     - B2B
@@ -159,6 +162,7 @@ PS:  Với B2B :
 
 
 **C. Doanh thu từ CARD**
+
 **1. Trang doanh thu chi tiết của Card**
 - Biểu đồ doanh thu của thẻ
     - Doanh thu của thẻ
