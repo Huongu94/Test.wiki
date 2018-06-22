@@ -21,6 +21,10 @@
 **4. Biểu đồ doanh thu Ví**
 
 **5. Biểu đồ doanh thu Game**
+ - Biểu đồ doanh thu từ Game : 
+    - All 
+    - Từ các game
+- Bảng top các game có doanh thu cao (chỉ show 5 game)
 
 ## I. Doanh thu chi tiết(chọn xem chi tiết trang doanh thu overview)
 
@@ -220,6 +224,150 @@ PS : Với thẻ  AC thì thêm bảng :
 
         - Bảng thống kê số lượng thẻ đã bán cho từng  kênh  , doanh thu ( theo time)
 ## II.  VÍ 
+
+**1. Trang overview Vi**́
+- Bảng doanh thu (luông tiền vào Ví)
+- Biểu đồ overview về user trong Ví: tổng user,  new user, user active. 
+- Bảng top các chức năng mang lại doanh thu cao
+- Hiển thị bảng thống kê số lượng các chức năng : 
+  - Hiển thị các mục : 
+       - Nạp tiền vào ví 
+      - Nạp tiền đt
+      - Mua mã thẻ
+       - Nạp game
+       -  Voucherr
+       -  Đổi giftcode/ voucher
+       -  Spin  
+  - Hiển thị số theo khung time hiện tại & khung time muốn so sánh.
+- Bảng chi tiết giao dịch Ví : 
+   - Hiển thị các trường : 
+      - STT
+      - ID giao dịch
+      - Tên giao dịch 
+      - TK thực hiện giao dịch 
+      - số tiền giao dịch 
+      - Hình thức giao dịch
+      - Bank giao dịch (nếu dùng bank)
+      - Time request
+      - Trạng thái giao dịch 
+     
+**2. Trang chi tiết user Ví**
+- Show biểu đồ thống kê user của Ví : 
+    - Tổng user
+    - User active 
+    - New user
+- Bảng thống kê lượt user install từ các nguồn :
+   - Các nguồn : 
+         - Appvn
+         - wifi chùa
+         - user tự nhiên 
+    - Có so sánh các time , tính % user từ các nguồn so với tổng.
+- Top các nguồn có lượt install user cao.
+
+**3. Trang các chức năng Ví**
+
+_a. Nạp ví_
+
+- Biểu đồ hiển thị luồng tiền vào Ví : 
+    - Tổng tiền chung 
+    - Tiền vào theo từng hình thức : 
+         - BANK
+         - Tiền mặt 
+         - E2E
+    - Có tính % chiếm của từng hình thức với tổng tiền vào
+- Biểu đồ tròn so sánh % tiền tới từ các hình thức
+   - Show tên hình thức
+   - Số tiền nạp vào 
+   - % chiếm của hình thức đó
+   
+- Bảng show top các ngân hàng có tiền Nạp vào Ví cao.
+    - Hiển thị các trường :
+        - STT
+        - Tên ngân hàng 
+        - Tổng tiền Nạp vào 
+    - Có seemore để show full bảng xếp hạng
+- Bảng giao dịch Nạp ví : 
+   - Các trường cần hiện : 
+       - STT
+       - ID giao dịch 
+       - TK giao dịch( user name, sđt)
+       - Hình thức giao dịch
+       - Bank nào
+       - Số tiền giao dịch
+       - Time requesst
+       - Time response
+       - Trạng thái giao dịch 
+       
+
+_b. Cash out_
+
+_c. Cashback_
+- Bảng thống kê số tiền cash back về Ví, so sánh các khung time
+- Bảng top các chức năng có tiền cashbakc về nhiều nhất 
+   - STT
+   - Tên chức năng 
+   - Số tiền nhận lại 
+-Bảng các giao dịch Cashback về Ví :
+    - stt
+    - id giao dịch 
+    - TK ( username. sđt)
+    - Tên chức năng 
+    - Số tiền giao dịch 
+    - Số tiền nhận cashback
+    - Hình thức giao dịch
+    - Time requesst 
+d. Mua mã thẻ
+- Bảng thống kê sô tiền đổ về mua mã thẻ  : 
+   - Tổng tiền đổ về mua thẻ
+   - Tổng tiền mua từng loại thẻ 
+- Bảng top các thẻ mua nhiều 
+- Bảng so sánh % tiền đổ về giữa các loại thẻ.
+- Bảng thống kê tiền mua thẻ theo các hình thức 
+   - ATM
+   - Visa
+   - TK Ví
+   ....
+- Bảng chi tiết  các giao dịch mua mã thẻ : 
+   - Hiển thị các trường :
+       - STT
+       - id giao dịch 
+       - TK ví 
+       - Loại thẻ
+       - Số lượng 
+       - Mệnh giá thẻ
+       - Tổng tiền giao dịch 
+       - Time mua 
+       - Trạng thái giao dịch
+e. Nạp tiền điện thoại 
+- Bảng thống kê số lần nạp tiền đt,  tổng tiền nạp điện thoại của user qua Ví 
+- So sánh giữa các nhà mạng : 
+    - Bảng thống kê  số lượng nạp điện thoại của từng nhà mạng
+    - Tổng tiền nạp đt của các nhà mạng đó 
+    - % chiếm của các nhà mạng
+    - Top các nhà mạng được nạp nhiều.
+- Bảng giao dịch nạp tiền điện thoại : 
+   - Hiển thị các trường : 
+      - STT
+      - ID giao dịch 
+      - Số điện thoại (tk ví)
+      - Nhà mạng 
+      - Mệnh giá 
+      - Hình thức nạp
+      - Time 
+      - trạng thái giao dịch
+      - Tiền cashback nếu có 
+
+f.Nạp game
+
+g. Spin
+
+h. Cá cược 
+
+i. Đổi Voucher/Giftcode
+
+k. Voucher
+
+l. Tổng tiền tồn đọng trong Ví
 
 ## III.  THẺ AC
 
