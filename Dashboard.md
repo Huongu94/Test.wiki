@@ -13,14 +13,19 @@
         + Số tiền giao dịch
         + Trạng thái giao dịch
 
-
 **3. Biểu đồ doanh thu thẻ AC**
+ - Biểu đồ doanh thu thẻ AC với các option hiển thị : 
+     - Doanh thu tổng từ thẻ AC
+     - Doanh thu từ các kênh phân phối : user, agency, dealer
 
 **4. Biểu đồ doanh thu Ví**
 
 **5. Biểu đồ doanh thu Game**
+
 ## I. Doanh thu chi tiết(chọn xem chi tiết trang doanh thu overview)
+
 **1. Biểu đồ so sánh doanh thu giữa các hình thức.**
+
  - Hiển thị bảng so sánh chi tiết doanh thu giữa các hình thức : 
    - Bank
    - E2E ( Ví điện tử)
@@ -54,16 +59,18 @@
    - User 
    - Nguồn giao dịch
    - Hình thức giao dịch 
-   - Thể loại
+  - Thể loại
    - Giá trị giao dịch
    - Time request
    - Time response
    - Trạng thái giao dịch
+
 ## II. Doanh thu theo hình thức( chọn xem doanh thu từng hình thức: BANK, VÍ, THẺ)
 
 **A. Doanh thu từ BANK**
 
 **1. Trang chi tiết doanh thu của BANK**
+
 - Biểu đồ doanh thu các hình thức của BANK : 
   - Hiển thị doanh thu BANK 
   - Doanh thu các hình thức : 
@@ -100,6 +107,7 @@
     - Tổng giao dịch fail ( % so sánh )
     
 **2.Trang chi tiết doanh thu các hình thức của BANK : ATM, VISA B2B**
+
 - Bảng doanh thu của hình thức đó,so sánh time.
 - Biểu đồ so sánh % doanh thu các ngân hàng của hình thức đó.
 - Top các ngân hàng có doanh thu cao qua hình thức đó : 
@@ -111,22 +119,21 @@
     - Có seemore để show full bảng sắp xếp
 - Bảng các giao dịch của hình thức đó
    - Hiển thị các trường : 
-
-        - STT
-        - ID 
-        - Tên giao dịch
-        - Bank nào
-        - Hình thức giao dịch : chỉ show giao dịch qua hình thức đó.
-        - Nguồn giao dịch
-        - Gía trị giao dịch
-        - Time request
-        - Time response
-        - Trạng thái giao dịch
+         - STT
+         - ID 
+         - Tên giao dịch
+         - Bank nào
+         - Hình thức giao dịch : chỉ show giao dịch qua hình thức đó.
+         - Nguồn giao dịch
+         - Gía trị giao dịch
+         - Time request
+         - Time response
+         - Trạng thái giao dịch
         
-
 **B. Doanh thu từ VÍ**
 
 **1. Trang doanh thu chi tiết của VÍ**
+
 - Show bảng doanh thu từ Ví ,có so sánh giữa các hình thức : 
     - B2B
     - E2E
@@ -151,19 +158,20 @@
        - Trạng thái giao dịch
      
 **2. Trang chi tiết doanh thu các hình thức của VÍ : B2B,E2E, Cash**
-- Bảng doanh thu của hình thức đó.
-- Bảng chi tiết giao dịch của hình thứcđó.
-PS:  Với B2B : 
-    - Bảng so sánh % doanh thu các ngân hàng qua B2
 
+- Bảng doanh thu của hình thức đó.
+- Với B2B :
+    - Bảng so sánh % doanh thu các ngân hàng qua B2
     - Top Bank chiếm doanh thu cao
     
+- Bảng chi tiết giao dịch của hình thứcđó.
 
 
 
 **C. Doanh thu từ CARD**
 
 **1. Trang doanh thu chi tiết của Card**
+
 - Biểu đồ doanh thu của thẻ
     - Doanh thu của thẻ
     - Doanh thu từng loại thẻ : 
@@ -191,6 +199,7 @@ PS:  Với B2B :
        - Time response 
      
 **2. Trang doanh thu chi tiết từng loại thẻ.(AC, NHÀ MẠNG, VCOIN, GATE...)**
+
 - Bảng Doanh thu của loại thẻ đó, so sánh doanh thu tổng của thẻ, doanh thu của các kênh bán
 - Bảng show số lượng thẻ đã bán của từng loại thẻ( có so sánh với số lượng đã bán trước đó, tăng giảm % )
 - Bảng giao dịch mua thẻ đó:
@@ -205,10 +214,152 @@ PS:  Với B2B :
        - Time request
        - Time response
 
-PS: Với thẻ  AC thì thêm bảng  
-       - Top các kênh bán thẻ có doanh thu cao
-       - Bảng thống kê số lượng thẻ đã bán cho từng  kênh  , doanh thu ( theo time)
+PS : Với thẻ  AC thì thêm bảng : 
+
+        - TOP các kênh bán thẻ có doanh thu cao
+
+        - Bảng thống kê số lượng thẻ đã bán cho từng  kênh  , doanh thu ( theo time)
 ## II.  VÍ 
 
 ## III.  THẺ AC
+
+**1. Trang doanh thu thẻ AC**
+
+- Biểu đồ doanh thu thẻ AC : 
+    - Doanh thu chung của thẻ AC
+    - Doanh thu các kênh bán 
+- Biểu đồ tròn so sánh % doanh thu các kênh :
+   - Hiển thị tên kênh bán 
+   - Hiển thị doanh thu kênh bán
+   - Hiển thị % chiếm so với tổng doanh thu chung
+- Bảng thống kê số thẻ đã bán cho các kênh, doanh thu số thẻ đã bán, doanh thu thẻ đã nạp (gạch)
+- Bảng thống kê doanh thu thẻ bán theo mệnh giá : 
+   - Hiển thị mệnh giá thẻ
+   - Số lượng thẻ đã bán 
+   - Doanh thu của mệnh giá đó
+   - Chiếm bao nhiêu % so với tổng doanh thu
+- Bảng xếp hạng kênh có doanh thu cao
+- Bảng realtime các giao dịch thẻ AC : 
+    - Hiển thị các trường  : 
+         - STT
+         - ID Giao dịch
+         - tên giao dịch 
+         - Kênh bán thẻ
+         - Người mua
+         - Số lượng thẻ
+         - Mệnh giá thẻ
+         - Tổng giá trị giao dịch
+         - Time request
+         - Time response
+         - Trạng thái giao dịch
+
+**2. Trang doanh thu của các kênh bán thẻ AC**
+
+**_a. Doanh thu từ User_**
+
+- Hiển thị bảng doanh thu từ User, so sánh với tổng doanh thu, có so sánh với time trước đó.
+- Bảng thống kê số thẻ AC : 
+    - Số thẻ AC đã mua từ user
+    - Số thẻ đã mua theo từng mệnh giá & doanh thu
+    - Top các mệnh giá thẻ được bán nhiều từ user
+- Bảng so sánh doanh thu bán thẻ và gạch.
+- Bảng các giao dịch mua bán thẻ từ User : 
+   - Các trường : 
+        - STT
+         - ID Giao dịch
+         - tên giao dịch 
+         - Kênh bán thẻ : User
+         - Người mua
+         - Số lượng thẻ
+         - Mệnh giá thẻ
+         - Tổng giá trị giao dịch
+         - Time request
+         - Time response
+         - Trạng thái giao dịch
+
+**_b. Doanh thu từ Agency, Dealer( 2 mục khác nhau nhưng biểu đồ tương tự nhau)_**
+
+_b.1 Doanh thu từ Agency_
+
+- Biểu đồ doanh thu của Agency : 
+   - So sánh với tổng doanh thu thẻ AC
+   - So sánh với doanh thu chung
+   - Doanh thu đến từ các cửa hàng  của đại lý
+ - Bảng thống kê số thẻ AC : 
+    - Số thẻ đã bán - doanh thu
+    - Mệnh giá và số lượng thẻ của mệnh giá đó đã bán - doanh thu 
+- Biểu đồ tròn so sánh % doanh thu các agency
+- Bảng hiển thị TOp các agency có doanh thu cao : 
+    - STT 
+    - Tên agency
+    - Doanh thu 
+    - % chiếm so với tổng doanh thu từ tổng Agency
+- Bảng hiển thị các giao dịch thẻ AC 
+   - Hiển thị các trường : 
+        - STT
+         - ID Giao dịch
+         - tên giao dịch 
+         - Kênh bán thẻ :Agency( hoặc dealer nếu ở phần dealer)
+         - Người mua
+         - Số lượng thẻ
+         - Mệnh giá thẻ
+         - Tổng giá trị giao dịch
+         - Time request
+         - Time response
+         - Trạng thái giao dịch
+
+_b.2 Doanh thu của từng Agency_
+- Biểu đồ doanh thu của Agency đó ,doanh thu các cửa hàng của Agency đó. 
+- Bảng thống kê số thẻAC : 
+    - Số thẻ AC đã mua bán
+    - Số thẻ AC theo mệnh giá , % doanh thu các mệnh giá đó.
+    - Số thẻ đã xuẩt cho từng cửa hàng của đại lý đó.
+- Bảng top các cửa hàng có doanh thu cao của agency đó : 
+    - STT
+    - Tên các cửa hàng 
+    -  Doanh thu đến từ cửa hàng đó
+- Biểu đồ so sánh % doanh thu giữa các cửa hàng trong agency đó
+- Bảng giao dịch từ Agency đó( các trường như phần trên)
+
 ## IV. GAME
+
+**1. Doanh thu từ Game**
+- Biểu đồ doanh thu từ Game với các option 
+    - Doanh thu từ Game 
+    - Doanh thu các game
+- Doanh thu theo các Game : 
+    - Biểu đồ so sánh % doanh thu các game
+    - Bảng TOP các game có doanh thu cao(só seemore để show full bảng xếp hạng) : 
+        - STT
+        - Tên game
+        - Doanh thu 
+- Doanh thu theo Kênh nạp: 
+   -  Biểu đồ tròn so sánh %  doanh thu phân theo kênh nạp game 
+       - Hiển thị  các kênh nạp game, doanh thu đến từ các kênh đó
+       -  % doanh thu mà kênh đó chiếm so với tổng 
+   - Bảng thống kê top các kênh nạp game mang lại doanh thu cao.
+- Doanh thu phân theo hình thức nạp Game:
+   - Biểu đồ tròn so sánh  % doanh thu phân theo hình thức nạp game (atm,visa...)
+   - Bảng thống kê top các hình thức nạp game mang lại doanh thu cao.
+- Bảng giao dịch realtime từ Game : 
+    - Các trường cần hiển thị : 
+        -   stt
+        -   id giao dịch
+        -   Tên giao dịch 
+        -   Tên game nạp
+        -   Tên tài khoản nạp game
+        -   Hình thức nạp game
+        -   Kênh nạp game
+        -   Mệnh giá nạp game
+        -   Loại thẻ (nếu là mua thẻ nạp game)
+        -   Tiền lãi(gạch)
+        -   Time 
+        -   Trạng thái giao dịch
+
+**2. Doanh thu từ từng Game** 
+- Bảng doanh thu của game đó, có so sánh với tổng doanh thu của Game nói chung. 
+- Bảng thống kê top các gói nạp game  : 
+   - Gía trị các gọi nạp, số lần mua gói và doanh thu các gói đó. 
+   - Top các gói nạp mang lại doanh thu cao.
+- Biểu đồ so sánh % nạp game theo các hình thức ( atm, visa ,ac...)
+- Bảng giao dịch nạp game(các trường như trên)
