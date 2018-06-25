@@ -219,9 +219,7 @@
        - Time response
 
 PS : Với thẻ  AC thì thêm bảng : 
-
         - TOP các kênh bán thẻ có doanh thu cao
-
         - Bảng thống kê số lượng thẻ đã bán cho từng  kênh  , doanh thu ( theo time)
 ## II.  VÍ 
 
@@ -316,7 +314,7 @@ _c. Cashback_
     - Số tiền nhận cashback
     - Hình thức giao dịch
     - Time requesst 
-d. Mua mã thẻ
+_d. Mua mã thẻ_
 - Bảng thống kê sô tiền đổ về mua mã thẻ  : 
    - Tổng tiền đổ về mua thẻ
    - Tổng tiền mua từng loại thẻ 
@@ -338,7 +336,7 @@ d. Mua mã thẻ
        - Tổng tiền giao dịch 
        - Time mua 
        - Trạng thái giao dịch
-e. Nạp tiền điện thoại 
+_e. Nạp tiền điện thoại _
 - Bảng thống kê số lần nạp tiền đt,  tổng tiền nạp điện thoại của user qua Ví 
 - So sánh giữa các nhà mạng : 
     - Bảng thống kê  số lượng nạp điện thoại của từng nhà mạng
@@ -357,17 +355,102 @@ e. Nạp tiền điện thoại
       - trạng thái giao dịch
       - Tiền cashback nếu có 
 
-f.Nạp game
+_f.Nạp game_
+- Hiển thị bảng thống kê số lần user nạp game, số lần nạp vào từng game
+- Hiển thị bảng thống kê tiền Nạp game : 
+  - Hiển thị số tiền nạp  vào game 
+  - Hiển thị các hình thức nạp game , số lần và số tiền nạp game theo từng hình thức đó.
+       - Nạp game qua Bank
+       - Nạp game qua Thẻ 
+       - Nạp qua tk Ví : Tài khoản chính & tài khoản Km
+-  Bảng thống kê top các game được nạp nhiều qua Ví. 
+   - STT 
+   - Tên game
+   - Doanh thu
+- Bảng chi tiết giao dịch nạp game : 
+   - Các trường cần hiển  thị : 
+      - STT
+      - ID giao dịch
+      - Tên tk
+      - SĐT tk 
+      - Tên giao dịch : Nạp game
+      - Tên game 
+      - Gói mua 
+      - Gía trị giao dịch
+      - Tiền cashback 
+      - Hình thức giao dịch
+           - Nếu là tk Ví thì sẽ có thêm là tk chính hay tk cashback
+           - Nếu là bank thì là bank gì
+      - Time giao dịch
+      - Trạng thái giao dịch
 
-g. Spin
-
-h. Cá cược 
-
+_g. Spin_
+- Bảng show số lượt mua spin, số tiền mua spin
+- Hiển thị bảng show số tiền trả thưởng cho spin 
+    - Quay spin
+    - Jackpot
+- Bảng chi tiết giao dịch mua Spin : 
+    - STT
+    - ID Giao dịch
+    - STK mua giao dịch 
+    - Gói mua 
+    - Số tiền giao dịch
+    - Time giao dịch
+    - Trạng thái
+_h. Cá cược _
+- Show bảng thống kê số lần cá cược, số tiền cá cược của mỗi hình thức : 
+    - Cá cược voucher
+    - Cá cược game
+    - Cược game ( mới ở ngoài game mà chưa nạp game)
+- Chi tiết giao dịch : 
+   - STT
+   - ID 
+   - tk cá cược 
+   - game 
+   - Hình thức cược
+   - Gía trị
+   - Time
+   - Trạng thái giao dịch
+  
 i. Đổi Voucher/Giftcode
+- Hiển thị tổng số spin đã được dùng để đổi voucher/giftcode
+- Thống kê số spin đã dùng để mua voucher, giftcode nào. 
+- Show top các voucher , giftcode được đổi nhiều nhất. 
+    - Voucher : 
+        - STT
+        - Tên voucher
+        - số lần được đổi mua
+    - Giftcode : 
+        - STT
+        -  Tên giftcode
+        -  số lần được đổi mua
+- Bảng chi tiết giao dịch đổi giftcode/voucher : 
+    - stt
+    - id 
+    - tài khoản 
+    - loại đổi : voucher/giftcode
+    - id loại đổi(id của voucher/giftcode)
+    - số lượt spin đổi 
+    - time
+    - trạng thái giao dịch
 
-k. Voucher
+_k. Voucher_
+- Hiển thị bảng thống kê số voucher(tính % so sánh tỉ lệ)
+      - Số voucher đã phát ra ( check theo time)
+      - Số voucher đã dùng
+      
+- Hiển thị bảng thống kê voucher theo loại : 
+      -  Số voucher đã phát cho từng loại ( voucher cá cược, ăn uống, game...)
+      -  Số voucher đã được sử dụng
+- Bảng top các  loại voucher : 
+    - voucher dc phát ra nhiều nhất
+    - voucher được sử dụng nhiều nhất
 
-l. Tổng tiền tồn đọng trong Ví
+
+_l. Tổng tiền tồn đọng trong Ví_
+- Biểu đồ show tổng số tiền tồn đọng trong ngày, có cho phép filter theo time để so sánh giữa các ngày.
+- So sánh % số tiền vào ví và số tiền tồn đọng trong ngày. 
+
 
 ## III.  THẺ AC
 
